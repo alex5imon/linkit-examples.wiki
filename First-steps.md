@@ -23,4 +23,4 @@ Full instructions [here](https://labs.mediatek.com/site/global/developer_tools/m
 
 ## Pins
 
-![](http://postimg.org/image/4whefbrgz/)
+![](http://imgur.com/Oq90Du8)
