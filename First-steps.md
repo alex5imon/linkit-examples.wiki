@@ -22,5 +22,4 @@ To SSH: `ssh root@mylinkit.local` or `ssh root@IP`
 Full instructions [here](https://labs.mediatek.com/site/global/developer_tools/mediatek_linkit_smart_7688/get_started/7688_duo/arduino/)
 
 ## Pins
-
-![](http://imgur.com/Oq90Du8 "LinkIt Smart Duo")
+![LinkIt Smart Duo](http://i.imgur.com/oWpNl5n.png)
