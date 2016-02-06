@@ -6,4 +6,4 @@
 
 NOTE: to go back to AP mode (to connect to a different network for example), press Wi-Fi button at least 5 seconds and reboot the LinkIt.  
 
-To SSH: `ssh root@10.0.0.190` (AP mode) or `ssh root@IP` (Station mode)  
+To SSH: `ssh root@mylinkit.local` or `ssh root@IP`    
