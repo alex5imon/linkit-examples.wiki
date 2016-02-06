@@ -20,3 +20,7 @@ To SSH: `ssh root@mylinkit.local` or `ssh root@IP`
 6) LinkIt Smart Duo should be ready to use under `Tools` > `Board`   
 
 Full instructions [here](https://labs.mediatek.com/site/global/developer_tools/mediatek_linkit_smart_7688/get_started/7688_duo/arduino/)
+
+## Pins
+
+![](http://postimg.org/image/4whefbrgz/)
