@@ -23,4 +23,4 @@ Full instructions [here](https://labs.mediatek.com/site/global/developer_tools/m
 
 ## Pins
 
-![](http://imgur.com/Oq90Du8)
+![](http://imgur.com/Oq90Du8 "LinkIt Smart Duo")
