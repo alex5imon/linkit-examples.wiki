@@ -5,6 +5,8 @@
 3) Copy the Consumer Key and Secret  
 4) Create a new token, and copy the Access Token Key and Secret  
 
+NOTE: make sure the app has `Read and Write` permission  
+
 # Setup LinkIt Smart Duo
 
 1) `pip install python-twitter`
