@@ -23,3 +23,9 @@ Full instructions [here](https://labs.mediatek.com/site/global/developer_tools/m
 
 ## Pins
 ![LinkIt Smart Duo](http://i.imgur.com/oWpNl5n.png)
+
+## Install packages
+`pip install requests, python-twitter`  
+
+## In case of emergency
+If you brick the board you can reset it by pressing the WiFi button during at least 20 seconds. The board will go back to factory configuration (including `AP mode`).
