@@ -6,7 +6,7 @@ STOP=15
 
 boot() {
     # launch the python script
-    python my_script.py
+    python my_script.py &
 }
 
 start() {        
@@ -21,7 +21,7 @@ stop() {
 
 restart() {        
     # launch the python script
-    python my_script.py
+    python my_script.py &
 }
 ```
 ### Move it to the correct folder
