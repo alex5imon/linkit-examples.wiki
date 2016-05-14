@@ -2,7 +2,7 @@
 
 ```sh
 #!/bin/sh /etc/rc.common
-START=10
+START=99
 STOP=15
 
 boot() {
@@ -25,6 +25,7 @@ restart() {
     python my_script.py &
 }
 ```
+**IMPORTANT**: make sure you use absolute path to `my_script.py`
 ### Move it to the correct folder
 `mv initScript /etc/init.d/`
 
