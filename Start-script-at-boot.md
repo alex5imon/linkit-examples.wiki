@@ -1,6 +1,7 @@
 ### Create the shell script
 
 ```sh
+#!/bin/sh /etc/rc.common
 START=10
 STOP=15
 
